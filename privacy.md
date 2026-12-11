@@ -68,3 +68,16 @@ This policy may be updated as Slotted changes. If the app's data practices chang
 ## Contact
 
 For privacy questions, contact the developer at: wyattflew@gmail.com
+
+## Android
+
+The Android version of Slotted works the same way, with Android's own services in place of Apple's:
+
+- **Calendar:** Slotted reads your calendar through Android's calendar provider to find open time, and writes an event only when you tap Add to Calendar. You can revoke calendar permission in Android Settings.
+- **Reminders:** local notifications scheduled on your device.
+- **Purchases:** Slotted Pro is sold through Google Play Billing. Slotted learns only whether you own Pro.
+- **Rating prompt:** Google Play's in-app review prompt; Slotted is not told whether you left a review.
+- **Home-screen widget:** reads your plan from the app's own storage on the device.
+- **Friends:** you add friends by scanning their QR code with Google's code scanner (Slotted itself gets no camera access, only the scanned code) or by opening their Slotted link. The same profile snapshot as on iPhone is shared, and iPhone and Android users can add each other.
+- **App lock:** if you turn it on, Android's BiometricPrompt asks for your fingerprint, face or screen lock. Slotted never receives biometric data.
+- Android may back up app data to your Google account if device backup is on.
